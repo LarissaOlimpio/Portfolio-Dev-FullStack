@@ -12,6 +12,7 @@ import { Section } from './components/Section';
 import { Pill } from './components/Pill';
 import { ExperienceCard } from './components/ExperienceCard';
 import { ProjectCard } from './components/ProjectCard';
+import { ContactForm } from './components/ContactForm';
 
 type Theme = 'dark' | 'light';
 type Preferences = {
@@ -253,7 +254,7 @@ function Home() {
             <p>{content.volunteer}</p>
           </article>
         </Section>
-        <section className="container section" id="contato">
+        <section className="container section contact-cta-section">
           <div className="contact-panel">
             <h2>{content.contactTitle}</h2>
             <p>{content.contactText}</p>
@@ -263,6 +264,9 @@ function Home() {
               </a>
             </div>
           </div>
+        </section>
+        <section className="container section contact-form-section" id="contato">
+          <ContactForm language={language} />
         </section>
       </main>
       <footer className="container footer">
