@@ -80,7 +80,7 @@ Bilingual (PT/EN), responsive, with a contact form that sends real emails throug
 ### ▶️ Run locally
 
 ```bash
-git clone <repository-url>
+git clone git@github.com:LarissaOlimpio/Portfolio-Dev-FullStack.git
 cd Portfolio-Dev-FullStack
 pnpm install
 pnpm dev
